@@ -53,3 +53,32 @@ When the notebook opens, choose **Kernel → Restart Kernel and Run All Cells**.
 - NIST, [*FIPS 180-4: Secure Hash Standard*](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf)
 - NIST, [*Examples with Intermediate Values: SHA-256*](https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/SHA256.pdf)
 - McLoughlin, Computational Theory module repository: <https://github.com/ianmcloughlin/computational-theory>
+
+## AI Use
+
+This project was developed with help from
+[Claude Code](https://claude.com/claude-code) (Anthropic, model
+Claude Opus 5.5) in VS Code. I used it as a learning and review aid,
+in line with the module's AI guidance.
+
+**Used for:**
+- Reviewing markdown and code cells for accuracy, clarity and PEP 8
+  compliance.
+- Explaining concepts I was unsure of, such as NumPy `uint32` overflow
+  behaviour and the Merkle–Damgård construction behind SHA-256.
+- Helping debug errors, including the CRLF line-ending issue in
+  `data/one-two-eight.txt` that changed the hash output.
+- Drafting GitHub issue text and suggesting how to structure commits.
+- Providing starting templates and draft wording (e.g. section
+  outlines, the notebook introduction), which I adapted and rewrote.
+
+**Not used for:** writing the core implementations. I wrote all the
+functions myself, with small test snippets suggested by AI. AI
+reviewed them and suggested fixes, which I evaluated and applied
+by hand where appropriate.
+
+All AI output was checked against FIPS 180-4, the NIST example
+vectors and Python's `hashlib` before it went into the notebook.
+Claude Code sessions don't have shareable links like claude.ai
+chats, so none are included. Full conversation logs are available
+on request.
